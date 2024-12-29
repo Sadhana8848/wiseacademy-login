@@ -1,0 +1,255 @@
+[
+    {
+      "validUser": {
+        "email": "sadhana36@gmail.com",
+        "password": "Test@1234"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "sadhana36@gmail.com",
+        "password": "wrongpassword"
+      },
+      "invalidEmail": {
+        "email": "invalidemail",
+        "password": "validpassword123"
+      }
+    },
+    {
+      "validUser": {
+        "email": "arjun123@gmail.com",
+        "password": "Password@567"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "arjun123@gmail.com",
+        "password": "IncorrectPass"
+      },
+      "invalidEmail": {
+        "email": "arjun.email",
+        "password": "ValidPass123!"
+      }
+    },
+    {
+      "validUser": {
+        "email": "rekha_kumar@yahoo.com",
+        "password": "SecurePass!9"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "rekha_kumar@yahoo.com",
+        "password": "12345"
+      },
+      "invalidEmail": {
+        "email": "rekha@.com",
+        "password": "RekhaPass1"
+      }
+    },
+    {
+      "validUser": {
+        "email": "john.doe@gmail.com",
+        "password": "JohnPass@123"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "john.doe@gmail.com",
+        "password": "JohnWrong@12"
+      },
+      "invalidEmail": {
+        "email": "johndoegmail.com",
+        "password": "JohnPass1"
+      }
+    },
+    {
+      "validUser": {
+        "email": "anita.sharma@outlook.com",
+        "password": "Anita!567"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "anita.sharma@outlook.com",
+        "password": "AnitaPass"
+      },
+      "invalidEmail": {
+        "email": "anitasharma@.outlook",
+        "password": "Secure123"
+      }
+    },
+    {
+      "validUser": {
+        "email": "james.bond@mi6.co.uk",
+        "password": "007Bond@Pass"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "james.bond@mi6.co.uk",
+        "password": "Incorrect007"
+      },
+      "invalidEmail": {
+        "email": "jamesbond@",
+        "password": "BondPass!"
+      }
+    },
+    {
+      "validUser": {
+        "email": "vikram.singh@xyz.in",
+        "password": "Vikram@1234"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "vikram.singh@xyz.in",
+        "password": "WrongVikram"
+      },
+      "invalidEmail": {
+        "email": "vikram.xyz",
+        "password": "VikramSecure1"
+      }
+    },
+    {
+      "validUser": {
+        "email": "meena.das@gmail.com",
+        "password": "MeenaPass#45"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "meena.das@gmail.com",
+        "password": "Wrong#Pass"
+      },
+      "invalidEmail": {
+        "email": "meena@.gmail",
+        "password": "Secure12"
+      }
+    },
+    {
+      "validUser": {
+        "email": "robert.jr@starkindustries.com",
+        "password": "IronMan#1"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "robert.jr@starkindustries.com",
+        "password": "WrongPass@12"
+      },
+      "invalidEmail": {
+        "email": "robert.jr",
+        "password": "StarkSecure123"
+      }
+    },
+    {
+      "validUser": {
+        "email": "natasha.romanoff@avengers.com",
+        "password": "BlackWidow@123"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "natasha.romanoff@avengers.com",
+        "password": "Wrong@123"
+      },
+      "invalidEmail": {
+        "email": "natasha@.avengers",
+        "password": "SecureBlack1"
+      }
+    },
+    {
+      "validUser": {
+        "email": "tony.stark@avengers.com",
+        "password": "IronMan#2"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "tony.stark@avengers.com",
+        "password": "Wrong@Password"
+      },
+      "invalidEmail": {
+        "email": "tonystark@avengers",
+        "password": "Secure#1"
+      }
+    },
+    {
+      "validUser": {
+        "email": "steve.rogers@avengers.com",
+        "password": "CapAmerica@123"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "steve.rogers@avengers.com",
+        "password": "WrongShield"
+      },
+      "invalidEmail": {
+        "email": "steve@rogers",
+        "password": "AmericaSecure!"
+      }
+    },
+    {
+      "validUser": {
+        "email": "clint.barton@avengers.com",
+        "password": "Hawkeye@45"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "clint.barton@avengers.com",
+        "password": "WrongArrow"
+      },
+      "invalidEmail": {
+        "email": "clint.barton@",
+        "password": "SecureArrow1"
+      }
+    },
+    {
+      "validUser": {
+        "email": "bruce.banner@avengers.com",
+        "password": "Hulk@1234"
+      },
+      "emptyFields": {
+        "email": "",
+        "password": ""
+      },
+      "wrongPassword": {
+        "email": "bruce.banner@avengers.com",
+        "password": "WrongHulk"
+      },
+      "invalidEmail": {
+        "email": "brucebanner.com",
+        "password": "SecureHulk!"
+      }
+    }
+  ]
+  
