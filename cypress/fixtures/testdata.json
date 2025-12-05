@@ -1,255 +1,101 @@
-[
+{
+  "validCredentials": {
+    "email": "sana986781@gmail.com",
+    "password": "Sadhana@77"
+  },
+  "invalidCredentials": [
     {
-      "validUser": {
-        "email": "sadhana36@gmail.com",
-        "password": "Test@1234"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "sadhana36@gmail.com",
-        "password": "wrongpassword"
-      },
-      "invalidEmail": {
-        "email": "invalidemail",
-        "password": "validpassword123"
-      }
+      "testCase": "Invalid Email",
+      "email": "invalid@test.com",
+      "password": "Sadhana@77",
+      "expectedError": "Invalid credentials"
     },
     {
-      "validUser": {
-        "email": "arjun123@gmail.com",
-        "password": "Password@567"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "arjun123@gmail.com",
-        "password": "IncorrectPass"
-      },
-      "invalidEmail": {
-        "email": "arjun.email",
-        "password": "ValidPass123!"
-      }
+      "testCase": "Invalid Password",
+      "email": "sana986781@gmail.com",
+      "password": "WrongPassword123",
+      "expectedError": "Invalid credentials"
     },
     {
-      "validUser": {
-        "email": "rekha_kumar@yahoo.com",
-        "password": "SecurePass!9"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "rekha_kumar@yahoo.com",
-        "password": "12345"
-      },
-      "invalidEmail": {
-        "email": "rekha@.com",
-        "password": "RekhaPass1"
-      }
+      "testCase": "Empty Email",
+      "email": "",
+      "password": "Sadhana@77",
+      "expectedError": "Email is required"
     },
     {
-      "validUser": {
-        "email": "john.doe@gmail.com",
-        "password": "JohnPass@123"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "john.doe@gmail.com",
-        "password": "JohnWrong@12"
-      },
-      "invalidEmail": {
-        "email": "johndoegmail.com",
-        "password": "JohnPass1"
-      }
+      "testCase": "Empty Password",
+      "email": "sana986781@gmail.com",
+      "password": "",
+      "expectedError": "Password is required"
     },
     {
-      "validUser": {
-        "email": "anita.sharma@outlook.com",
-        "password": "Anita!567"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "anita.sharma@outlook.com",
-        "password": "AnitaPass"
-      },
-      "invalidEmail": {
-        "email": "anitasharma@.outlook",
-        "password": "Secure123"
-      }
+      "testCase": "Both Fields Empty",
+      "email": "",
+      "password": "",
+      "expectedError": "Email is required"
     },
     {
-      "validUser": {
-        "email": "james.bond@mi6.co.uk",
-        "password": "007Bond@Pass"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "james.bond@mi6.co.uk",
-        "password": "Incorrect007"
-      },
-      "invalidEmail": {
-        "email": "jamesbond@",
-        "password": "BondPass!"
-      }
+      "testCase": "Invalid Email Format",
+      "email": "notanemail",
+      "password": "Sadhana@77",
+      "expectedError": "Invalid email format"
     },
     {
-      "validUser": {
-        "email": "vikram.singh@xyz.in",
-        "password": "Vikram@1234"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "vikram.singh@xyz.in",
-        "password": "WrongVikram"
-      },
-      "invalidEmail": {
-        "email": "vikram.xyz",
-        "password": "VikramSecure1"
-      }
+      "testCase": "Email with Spaces",
+      "email": " sana986781@gmail.com ",
+      "password": "Sadhana@77",
+      "expectedError": "Invalid credentials"
     },
     {
-      "validUser": {
-        "email": "meena.das@gmail.com",
-        "password": "MeenaPass#45"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "meena.das@gmail.com",
-        "password": "Wrong#Pass"
-      },
-      "invalidEmail": {
-        "email": "meena@.gmail",
-        "password": "Secure12"
-      }
+      "testCase": "SQL Injection Attempt",
+      "email": "admin'--",
+      "password": "' OR '1'='1",
+      "expectedError": "Invalid credentials"
     },
     {
-      "validUser": {
-        "email": "robert.jr@starkindustries.com",
-        "password": "IronMan#1"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "robert.jr@starkindustries.com",
-        "password": "WrongPass@12"
-      },
-      "invalidEmail": {
-        "email": "robert.jr",
-        "password": "StarkSecure123"
-      }
+      "testCase": "XSS Attempt",
+      "email": "<script>alert('XSS')</script>",
+      "password": "Sadhana@77",
+      "expectedError": "Invalid email format"
     },
     {
-      "validUser": {
-        "email": "natasha.romanoff@avengers.com",
-        "password": "BlackWidow@123"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "natasha.romanoff@avengers.com",
-        "password": "Wrong@123"
-      },
-      "invalidEmail": {
-        "email": "natasha@.avengers",
-        "password": "SecureBlack1"
-      }
-    },
-    {
-      "validUser": {
-        "email": "tony.stark@avengers.com",
-        "password": "IronMan#2"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "tony.stark@avengers.com",
-        "password": "Wrong@Password"
-      },
-      "invalidEmail": {
-        "email": "tonystark@avengers",
-        "password": "Secure#1"
-      }
-    },
-    {
-      "validUser": {
-        "email": "steve.rogers@avengers.com",
-        "password": "CapAmerica@123"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "steve.rogers@avengers.com",
-        "password": "WrongShield"
-      },
-      "invalidEmail": {
-        "email": "steve@rogers",
-        "password": "AmericaSecure!"
-      }
-    },
-    {
-      "validUser": {
-        "email": "clint.barton@avengers.com",
-        "password": "Hawkeye@45"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "clint.barton@avengers.com",
-        "password": "WrongArrow"
-      },
-      "invalidEmail": {
-        "email": "clint.barton@",
-        "password": "SecureArrow1"
-      }
-    },
-    {
-      "validUser": {
-        "email": "bruce.banner@avengers.com",
-        "password": "Hulk@1234"
-      },
-      "emptyFields": {
-        "email": "",
-        "password": ""
-      },
-      "wrongPassword": {
-        "email": "bruce.banner@avengers.com",
-        "password": "WrongHulk"
-      },
-      "invalidEmail": {
-        "email": "brucebanner.com",
-        "password": "SecureHulk!"
-      }
+      "testCase": "Special Characters in Email",
+      "email": "test!@#$%^&*()@test.com",
+      "password": "Sadhana@77",
+      "expectedError": "Invalid credentials"
     }
-  ]
-  
+  ],
+  "edgeCases": [
+    {
+      "testCase": "Very Long Email",
+      "email": "verylongemailaddressthatexceedsnormallimits@verylongdomainname.com",
+      "password": "Sadhana@77"
+    },
+    {
+      "testCase": "Very Long Password",
+      "email": "sana986781@gmail.com",
+      "password": "VeryLongPassword123!@#VeryLongPassword123!@#VeryLongPassword123!@#"
+    },
+    {
+      "testCase": "Numeric Email",
+      "email": "12345@test.com",
+      "password": "Sadhana@77"
+    },
+    {
+      "testCase": "Case Sensitive Email",
+      "email": "SANA986781@GMAIL.COM",
+      "password": "Sadhana@77"
+    }
+  ],
+  "testUrls": {
+    "homepage": "https://www.wiseadmit.io",
+    "loginPage": "https://www.wiseadmit.io/applynow",
+    "dashboard": "https://www.wiseadmit.io"
+  },
+  "waitTimes": {
+    "short": 1000,
+    "medium": 3000,
+    "long": 5000,
+    "apiResponse": 10000
+  }
+}
